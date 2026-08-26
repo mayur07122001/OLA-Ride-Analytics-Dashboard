@@ -1,21 +1,10 @@
-**1. Project Title
+**1. Project Title:    OLA Ride Analytics Dashboard
 
-OLA Ride Analytics Dashboard
+2. Project Overview : An end-to-end analysis of OLA ride-booking data using SQL and Power BI to analyze bookings, revenue, cancellations, vehicle performance, and customer/driver ratings.
 
-2. Project Overview
+3. Tools & Technologies:  SQL/MySQL,Power BI, DAX,PowerQuery,Excel/CSV\
 
-An end-to-end analysis of OLA ride-booking data using SQL and Power BI to analyze bookings, revenue, cancellations, vehicle performance, and customer/driver ratings.
-
-3. Tools & Technologies
-
-SQL / MySQL
-Power BI
-DAX
-Power Query
-Excel/CSV\
-
-**4. Business Questions
-*Your 10 SQL questions, such as:
+**4. Business Questions *Your 10 SQL questions, such as:
 
 1. Retrieve all successful bookings:
 2. Find the average ride distance for each vehicle type:
@@ -30,25 +19,10 @@ Excel/CSV\
 
 
 6. Power BI Dashboard
-Dashboard pages:
+Dashboard pages: 1) Overall 2) Vehicle Type 3)Revenue 4)Cancellation 5)Ratings
 
-Overall
-Vehicle Type
-Revenue
-Cancellation
-Ratings
+7. Key Insights:  Total bookings: 103K , Successful bookings: 64K, Cancelled bookings: 28.9K, Cancellation rate: 28.08%, Average ratings are approximately 4.0
 
-7. Key Insights:
-   
-Total bookings: 103K
-Successful bookings: 64K
-Cancelled bookings: 28.9K
-Cancellation rate: 28.08%
-Average ratings are approximately 4.0
+8. SQL Analysis:    created SQL queries for filtering, aggregation, grouping, ranking, and business analysis.
 
-8. SQL Analysis
-   created SQL queries for filtering, aggregation, grouping, ranking, and business analysis.
-
-10. Project Files
-   .pbix → Power BI dashboard
-   .sql → SQL analysis
+10. Project Files:   .pbix → Power BI dashboard ,   .sql → SQL analysis
