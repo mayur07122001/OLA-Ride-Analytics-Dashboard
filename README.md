@@ -14,8 +14,8 @@ DAX
 Power Query
 Excel/CSV\
 
-4. Business Questions
-Your 10 SQL questions, such as:
+**4. Business Questions
+*Your 10 SQL questions, such as:
 
 1. Retrieve all successful bookings:
 2. Find the average ride distance for each vehicle type:
@@ -38,7 +38,7 @@ Revenue
 Cancellation
 Ratings
 
-6. Key Insights:
+7. Key Insights:
    
 Total bookings: 103K
 Successful bookings: 64K
